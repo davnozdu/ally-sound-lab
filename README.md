@@ -1,5 +1,7 @@
 # Ally Sound Lab
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 [Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader) plugin for the ROG Ally / Xbox Ally X on CachyOS. Real-time virtual 7.1 / stereo-to-3D upmix for headphones, the built-in speakers and XREAL glasses, with per-app profiles and a neural voice separator for films, in Game Mode.
 
 Плагин Decky для ROG Ally на CachyOS. Перехватывает весь звук игр и фильмов в игровом режиме, делает из него объёмный звук для наушников, встроенных динамиков или очков XREAL и отдаёт на текущий аудиовыход.
@@ -108,3 +110,13 @@ npm run build                 # dist/index.js
 - Decky собран PyInstaller-ом и выставляет `LD_LIBRARY_PATH` на свою `libstdc++`, с которой системный mpv падает. Поэтому `main.py` очищает `LD_*` у дочерних процессов.
 - `pactl` в PipeWire не отдаёт `index` в `--format=json list modules`, поэтому модуль ищется через `pactl list short modules`.
 - Игры выбирают число каналов при запуске, поэтому обработку нужно включать до запуска игры. С профилем по умолчанию она включена всегда.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
